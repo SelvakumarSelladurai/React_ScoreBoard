@@ -1,3 +1,4 @@
+<img width="1678" height="942" alt="image" src="https://github.com/user-attachments/assets/123047f0-f785-45cb-9055-b851301765b7" />
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
